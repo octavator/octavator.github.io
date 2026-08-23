@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Théophile de Cagny — App Policies</title>
+<meta name="description" content="Privacy policies and support pages for apps by Théophile de Cagny.">
+<style>
+  :root {
+    --bg: #FFF8F4; --panel: #FFFFFF; --ink: #2A1B20; --muted: #7B6A70;
+    --line: rgba(42, 27, 32, 0.12); --accent: #FF3D63;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171013; --panel: #201619; --ink: #F7EFF1; --muted: #B4A0A7;
+      --line: rgba(255, 255, 255, 0.13); --accent: #FF6B84;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 80px; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 64px 0 6px; letter-spacing: -0.02em; }
+  .lede { color: var(--muted); margin: 0 0 36px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.07em;
+    color: var(--muted); margin: 36px 0 12px;
+  }
+  .card {
+    display: flex; align-items: center; gap: 15px; text-decoration: none;
+    color: inherit; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 10px;
+  }
+  .card:hover { border-color: var(--accent); }
+  .mark {
+    width: 44px; height: 44px; border-radius: 11px; flex: none;
+    background: linear-gradient(135deg, #FFB25A 0%, #FF7A55 35%, #FF3D63 68%, #C9114A 100%);
+    display: grid; place-items: center;
+  }
+  .mark svg { width: 25px; height: 25px; display: block; }
+  .card b { display: block; font-size: 16px; font-weight: 600; }
+  .card span { color: var(--muted); font-size: 14px; }
+  footer {
+    margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>App policies</h1>
+  <p class="lede">Privacy policies for apps published by Théophile de Cagny.</p>
+
+  <h2>Love Reminder</h2>
+
+  <a class="card" href="lovereminder/privacy/">
+    <div class="mark">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path fill="#fff" d="M50 90 C 48.5 90, 46 88.5, 42 85 C 22 68, 4 50, 4 31
+          C 4 16, 16.5 5, 30.5 5 C 40 5, 46.5 10, 50 17.5
+          C 53.5 10, 60 5, 69.5 5 C 83.5 5, 96 16, 96 31
+          C 96 50, 78 68, 58 85 C 54 88.5, 51.5 90, 50 90 Z"/>
+      </svg>
+    </div>
+    <div>
+      <b>Privacy Policy</b>
+      <span>English and French · no data collected</span>
+    </div>
+  </a>
+
+  <footer>
+    Questions about any of these:
+    <a href="mailto:theophile.decagny@gmail.com">theophile.decagny@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
