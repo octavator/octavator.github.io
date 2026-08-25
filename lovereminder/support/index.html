@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Love Reminder</title>
+<meta name="description" content="Help and contact for the Love Reminder wedding countdown app.">
+<style>
+  :root {
+    --bg: #FFF8F4; --panel: #FFFFFF; --ink: #2A1B20; --muted: #7B6A70;
+    --line: rgba(42, 27, 32, 0.12); --accent: #FF3D63; --accent-soft: rgba(255, 61, 99, 0.09);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171013; --panel: #201619; --ink: #F7EFF1; --muted: #B4A0A7;
+      --line: rgba(255, 255, 255, 0.13); --accent: #FF6B84; --accent-soft: rgba(255, 107, 132, 0.13);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 80px; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header.masthead { display: flex; align-items: center; gap: 14px; padding: 48px 0 8px; }
+  .mark {
+    width: 46px; height: 46px; border-radius: 11px; flex: none;
+    background: linear-gradient(135deg, #FFB25A 0%, #FF7A55 35%, #FF3D63 68%, #C9114A 100%);
+    display: grid; place-items: center;
+  }
+  .mark svg { width: 26px; height: 26px; display: block; }
+  .masthead h1 { font-size: 21px; margin: 0; letter-spacing: -0.02em; }
+  .masthead p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+  .contact {
+    margin: 24px 0 8px; padding: 20px 22px; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 14px;
+  }
+  .contact p { margin: 0; }
+  .contact a { font-size: 18px; font-weight: 600; }
+  .contact small { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
+  h2 {
+    font-size: 17px; margin: 38px 0 10px; letter-spacing: -0.01em;
+    padding-bottom: 7px; border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 15.5px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: var(--accent); }
+  .langbar { margin: 26px 0 0; font-size: 14px; color: var(--muted); }
+  .langbar a { text-decoration: none; font-weight: 600; }
+  hr.split { margin: 64px 0 0; border: 0; border-top: 1px solid var(--line); }
+  footer {
+    margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path fill="#fff" d="M50 90 C 48.5 90, 46 88.5, 42 85 C 22 68, 4 50, 4 31
+          C 4 16, 16.5 5, 30.5 5 C 40 5, 46.5 10, 50 17.5
+          C 53.5 10, 60 5, 69.5 5 C 83.5 5, 96 16, 96 31
+          C 96 50, 78 68, 58 85 C 54 88.5, 51.5 90, 50 90 Z"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Love Reminder</h1>
+      <p>Support</p>
+    </div>
+  </header>
+
+  <p class="langbar"><a href="#francais">Lire en français ↓</a></p>
+
+  <div class="contact">
+    <p><a href="mailto:theophile.decagny@gmail.com">theophile.decagny@gmail.com</a></p>
+    <small>Write any time. It is one person answering, so give it a day or two.</small>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <h3>We are seeing different messages on our two phones</h3>
+  <p>This is the one thing worth getting right. The daily message is worked out
+  from the number of days left and the size of your message list — it is not
+  random, which is what lets two phones land on the same line with no account and
+  no server between them.</p>
+  <p>That only holds while both phones have <strong>exactly the same list</strong>.
+  Check that both of you have:</p>
+  <ul>
+    <li>the same custom messages, spelled the same way;</li>
+    <li>the same <em>Use the built-in messages</em> setting, both on or both off.</li>
+  </ul>
+  <p>If one of you adds a message and the other does not, the lists are different
+  lengths and the two phones drift apart the same day.</p>
+
+  <h3>My daily reminder is not arriving</h3>
+  <ul>
+    <li>Check <em>Daily reminder</em> is on in Settings, and that the time is the
+    one you expect.</li>
+    <li>Check notifications are allowed for Love Reminder in your phone's own
+    settings. If you declined the first time you were asked, the app cannot ask
+    again — it has to be turned back on there.</li>
+    <li>Reminders are scheduled on your device for the next 60 days. Open the app
+    every couple of months and the next stretch is scheduled automatically.</li>
+  </ul>
+
+  <h3>The countdown looks a day off</h3>
+  <p>The counter runs to the ceremony time, not to midnight. If you never set a
+  ceremony time it is <strong>11:00</strong>, so a wedding "on Saturday" counts
+  down to Saturday morning. Set the real time in Settings and the hours, minutes
+  and seconds line up.</p>
+  <p>The ceremony time only affects that ticker and when the confetti starts. Your
+  daily reminder is unaffected.</p>
+
+  <h3>I deleted the app and lost my messages</h3>
+  <p>Everything you type stays on your phone and nowhere else — that is the point
+  of the app having no account and no server. It also means we hold no copy and
+  cannot restore anything. Deleting the app deletes your date, your link and your
+  messages permanently.</p>
+  <p>If your messages matter to you, keep them written down somewhere else too.</p>
+
+  <h3>How do I change what the heart opens?</h3>
+  <p>Settings → <em>Heart link</em>. Any link works — a wedding site, a shared
+  album, a playlist, a letter. Leave it empty and the heart simply beats without
+  opening anything.</p>
+
+  <h3>Can I change the language?</h3>
+  <p>The app follows your phone's language. To override it, use Settings →
+  <em>Language</em>. If you and your partner use different languages, remember the
+  built-in messages differ per language, so your lists will differ too — see the
+  first question.</p>
+
+  <h3>Something else</h3>
+  <p>Email me. Telling me your phone model and what you were doing when it went
+  wrong will usually save a round trip.</p>
+
+  <h2>Privacy</h2>
+  <p>Love Reminder collects nothing you type. The full policy is at
+  <a href="../privacy/">the privacy page</a>.</p>
+
+  <hr class="split">
+
+  <header class="masthead" id="francais">
+    <div class="mark">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path fill="#fff" d="M50 90 C 48.5 90, 46 88.5, 42 85 C 22 68, 4 50, 4 31
+          C 4 16, 16.5 5, 30.5 5 C 40 5, 46.5 10, 50 17.5
+          C 53.5 10, 60 5, 69.5 5 C 83.5 5, 96 16, 96 31
+          C 96 50, 78 68, 58 85 C 54 88.5, 51.5 90, 50 90 Z"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Love Reminder</h1>
+      <p>Aide</p>
+    </div>
+  </header>
+
+  <div class="contact">
+    <p><a href="mailto:theophile.decagny@gmail.com">theophile.decagny@gmail.com</a></p>
+    <small>Écrivez quand vous voulez. C'est une seule personne qui répond, comptez
+    un jour ou deux.</small>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+
+  <h3>Nous voyons des messages différents sur nos deux téléphones</h3>
+  <p>C'est le point à surveiller. Le message du jour se déduit du nombre de jours
+  restants et de la taille de votre liste de messages : il n'est jamais tiré au
+  hasard, et c'est ce qui permet à deux téléphones d'afficher la même phrase sans
+  compte ni serveur entre eux.</p>
+  <p>Cela ne fonctionne que si les deux téléphones ont
+  <strong>exactement la même liste</strong>. Vérifiez que vous avez tous les deux :</p>
+  <ul>
+    <li>les mêmes messages personnalisés, écrits à l'identique ;</li>
+    <li>le même réglage <em>Utiliser les messages fournis</em>, activé ou désactivé
+    des deux côtés.</li>
+  </ul>
+  <p>Si l'un ajoute un message et l'autre non, les listes n'ont plus la même
+  longueur et les deux téléphones divergent le jour même.</p>
+
+  <h3>Mon rappel quotidien n'arrive pas</h3>
+  <ul>
+    <li>Vérifiez que <em>Rappel quotidien</em> est activé dans les réglages, et que
+    l'heure est bien celle que vous attendez.</li>
+    <li>Vérifiez que les notifications sont autorisées pour Love Reminder dans les
+    réglages de votre téléphone. Si vous avez refusé la première fois, l'application
+    ne peut plus vous le redemander : il faut les réactiver là-bas.</li>
+    <li>Les rappels sont programmés sur votre téléphone pour les 60 prochains
+    jours. Ouvrez l'application tous les deux mois et la suite se programme toute
+    seule.</li>
+  </ul>
+
+  <h3>Le compte à rebours semble décalé d'un jour</h3>
+  <p>Le compteur va jusqu'à l'heure de la cérémonie, pas jusqu'à minuit. Si vous
+  n'avez pas renseigné d'heure, c'est <strong>11h00</strong> : un mariage « samedi »
+  compte donc jusqu'au samedi matin. Renseignez l'heure réelle dans les réglages et
+  les heures, minutes et secondes tombent juste.</p>
+  <p>L'heure de la cérémonie n'influe que sur ce compteur et sur le moment où
+  partent les confettis. Votre rappel quotidien n'est pas concerné.</p>
+
+  <h3>J'ai supprimé l'application et perdu mes messages</h3>
+  <p>Tout ce que vous saisissez reste sur votre téléphone et nulle part ailleurs —
+  c'est tout l'intérêt d'une application sans compte ni serveur. Cela veut aussi
+  dire que nous n'en gardons aucune copie et ne pouvons rien restaurer. Supprimer
+  l'application efface définitivement votre date, votre lien et vos messages.</p>
+  <p>Si vos messages comptent pour vous, gardez-en une trace ailleurs.</p>
+
+  <h3>Comment changer ce qu'ouvre le cœur ?</h3>
+  <p>Réglages → <em>Lien du cœur</em>. N'importe quel lien fonctionne : un site de
+  mariage, un album partagé, une playlist, une lettre. Laissez-le vide et le cœur
+  se contente de battre sans rien ouvrir.</p>
+
+  <h3>Puis-je changer la langue ?</h3>
+  <p>L'application suit la langue de votre téléphone. Pour la forcer, allez dans
+  Réglages → <em>Langue</em>. Si vous et votre moitié utilisez des langues
+  différentes, rappelez-vous que les messages fournis diffèrent d'une langue à
+  l'autre : vos listes différeront donc aussi, voir la première question.</p>
+
+  <h3>Autre chose</h3>
+  <p>Écrivez-moi. Préciser votre modèle de téléphone et ce que vous étiez en train
+  de faire fait généralement gagner un aller-retour.</p>
+
+  <h2>Confidentialité</h2>
+  <p>Love Reminder ne collecte rien de ce que vous saisissez. La politique complète
+  est sur <a href="../privacy/">la page dédiée</a>.</p>
+
+  <footer>
+    Love Reminder — a wedding countdown for two.
+    <a href="../../">Other pages</a>
+  </footer>
+
+</div>
+</body>
+</html>
